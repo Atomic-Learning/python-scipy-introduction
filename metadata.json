@@ -1,6 +1,6 @@
 {
-    "title": "Python: SciPy Introduction",
-    "slug": "python-scipy-introduction",
+    "title": "SciPy: Introduction",
+    "slug": "scipy-introduction",
     "description": "An introduction to SciPy as a Python module for scientific computing, built on NumPy and providing efficient numerical routines.",
     "authors": [
         "chris-cooling"
@@ -12,7 +12,7 @@
     "duration": 2,
     "prerequisites": [
         "python-packages",
-        "python-numpy-introduction"
+        "numpy-introduction"
     ],
     "related": []
 }
